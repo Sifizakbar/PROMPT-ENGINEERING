@@ -301,84 +301,13 @@ def generate(model, prompt_tokens, max_new_tokens):
 
 ## 10. Comparative Evaluation of ChatGPT and Google Gemini
 
-1. Objective
-The aim of this experiment is to test and compare how two different Generative AI tools—ChatGPT and Gemini—respond when given the exact same prompts. For each of the five given topics, I wrote a clear prompt, tested it on both tools, and compared their answers based on accuracy, creativity, hallucination, reasoning, speed, and usefulness for engineering students.
-
-2. Tools Selected & Approach
-From the four tools mentioned (ChatGPT, Gemini, Claude, and Perplexity), I selected ChatGPT and Gemini because they are widely used and easy to compare side by side. I opened a new chat window for each question and pasted the exact same prompt into both tools so the comparison would be fair.
-
-Prompt Used
-"Explain the basic concepts of Generative AI in simple terms for an engineering student. Also explain the difference between discriminative models and generative models with simple examples like VAEs and GANs."
-Criteria	ChatGPT Response	Gemini Response
-Accuracy	Correctly explained how generative AI creates new content while discriminative models only classify existing data.	Also gave accurate definitions and clearly listed examples like spam detection vs. image generation.
-Creativity	Used a simple real-life example comparing a teacher grading an exam to a student writing an essay.	Used clean bullet points and bold keywords that made the explanation easy to read.
-Hallucination	No wrong information or fake facts were found in the answer.	No hallucinations; all concepts matched our classroom notes.
-Reasoning	Explained the topic step by step from basic AI to generative models in a smooth flow.	Directly answered each part of the prompt in a logical order.
-Speed	Very fast; finished typing the full answer in around 5 seconds.	Almost instant; generated the whole response in about 4 seconds.
-Sifiz A (212225040414) — Generative AI Lab Report
-Page 1 of 5
-Criteria	ChatGPT Response	Gemini Response
-Engineering Usefulness	Very helpful for quick exam revision and understanding basic concepts.	Useful for making short study notes and preparing lab records.
-4. Exercise 2: Generative AI Architectures (Transformers)
-Prompt Used
-"Explain the Transformer architecture in Generative AI and why it is better than older models like RNNs and LSTMs. Briefly explain self-attention, positional encoding, and encoder-decoder blocks."
-Criteria	ChatGPT Response	Gemini Response
-Accuracy	Properly explained parallel processing in Transformers and how self-attention links words in a sentence.	Accurately covered self-attention, positional encoding, and why RNNs were slow on long sentences.
-Creativity	Explained attention by showing how a model links the word "it" to the right noun in a sentence.	Compared positional encoding to adding page numbers to shuffled pages of a book.
-Hallucination	No false details; all technical terms were used properly.	No hallucinations observed in the architecture overview.
-Reasoning	Clearly connected parallel word processing to faster model training on GPUs.	Broke down encoder and decoder roles cleanly so it was easy to follow.
-Speed	Generated the response smoothly in about 6 seconds.	Generated the full text within 5 seconds.
-Engineering Usefulness	Good for understanding how modern models like GPT work under the hood.	Great for clearing doubts on why Transformers replaced older sequence models.
-5. Exercise 3: Generative AI Architecture and Its Applications
-Prompt Used
-"List different Generative AI architectures like Transformers, Diffusion Models, and GANs, and explain their practical applications in coding, healthcare, design, and engineering."
-Criteria	ChatGPT Response	Gemini Response
-Accuracy	Correctly matched Transformers with text/code generation and Diffusion models with image creation.	Accurately mapped each architecture to real-world use cases across all four fields.
-Sifiz A (212225040414) — Generative AI Lab Report
-Page 2 of 5
-Criteria	ChatGPT Response	Gemini Response
-Creativity	Included practical examples like code autocompletion, bug fixing, and 3D product prototyping.	Added examples like medical scan enhancement and automated report drafting.
-Hallucination	No made-up tools or unrealistic claims were seen.	No hallucinations; kept all applications realistic and current.
-Reasoning	Explained why each architecture fits its job (for example, diffusion works best for images).	Grouped the applications neatly by industry, making the answer easy to scan.
-Speed	Completed the list in roughly 6 seconds.	Finished generating in around 4.5 seconds.
-Engineering Usefulness	Useful for brainstorming mini-project ideas using Generative AI.	Helpful for seeing how different AI models are applied in industry.
-6. Exercise 4: Impact of Scaling in Large Language Models
-Prompt Used
-"What is the impact of scaling in Large Language Models (LLMs)? Explain how increasing model parameters, training data, and computing power improves performance, and mention any limitations."
-Criteria	ChatGPT Response	Gemini Response
-Accuracy	Accurately explained the relationship between parameter count, dataset size, and compute cost.	Correctly explained scaling laws and mentioned emergent abilities in larger models.
-Creativity	Explained scaling clearly by comparing small vs. large models on reasoning tasks.	Used a simple summary table showing pros and cons of scaling up LLMs.
-Hallucination	No inaccuracies; properly noted that bigger models still make mistakes.	No hallucinations; stayed focused on standard ML concepts.
-Reasoning	Balanced both the benefits (better accuracy) and drawbacks (high GPU cost and energy use).	Clearly showed why data quality matters just as much as model size.
-Speed	Took about 5.5 seconds to generate the complete response.	Took about 4.5 seconds to output the full answer.
-Engineering Usefulness	Helps engineers understand hardware limits and cloud costs when choosing a model.	Useful for understanding why smaller fine-tuned models are often preferred in practice.
-Sifiz A (212225040414) — Generative AI Lab Report
-Page 3 of 5
-7. Exercise 5: Understanding LLMs and How They Are Built
-Prompt Used
-"Explain what a Large Language Model (LLM) is and describe the main steps used to build one from scratch, including data collection, tokenization, pre-training, fine-tuning, and RLHF."
-Criteria	ChatGPT Response	Gemini Response
-Accuracy	Correctly described all five stages in proper sequence from raw text cleaning to RLHF alignment.	Accurately explained tokenization, next-word prediction, and human feedback tuning.
-Creativity	Compared pre-training to general school education and fine-tuning to specialized job training.	Showed a simple example of how a sentence is broken into smaller word tokens.
-Hallucination	Zero hallucinations; every step was accurate and easy to verify.	No hallucinations; gave a clean, factual overview of the training pipeline.
-Reasoning	Explained why each stage is needed before moving to the next step.	Connected RLHF directly to making AI responses safer and more polite for users.
-Speed	Finished generating the 5-step guide in around 6 seconds.	Finished generating in around 5 seconds.
-Engineering Usefulness	Very clear roadmap for students learning how LLMs are trained and customized.	Helpful for understanding where fine-tuning fits into real-world AI projects.
-# 8. Overall Comparison Summary
-Parameter	ChatGPT	Gemini	Overall Observation
-Accuracy	Consistently accurate across all 5 technical topics.	Equally accurate with clear textbook-style definitions.	Both performed very well.
-Creativity	Great at using everyday analogies to explain hard topics.	Good at organizing points with clear headings and examples.	ChatGPT felt slightly more conversational.
-Hallucination	No false facts found during testing.	No false facts found during testing.	Both were reliable for standard concepts.
-Reasoning	Strong step-by-step explanations with smooth transitions.	Direct, well-structured answers that hit every point.	Both showed solid logical flow.
-Speed	Fast response time (5–6 seconds per prompt).	Slightly faster response time (4–5 seconds per prompt).	Gemini was marginally quicker.
-Sifiz A (212225040414) — Generative AI Lab Report
-Page 4 of 5
-Parameter	ChatGPT	Gemini	Overall Observation
-Engineering Usefulness	Best for understanding concepts through simple examples.	Best for quick, structured notes and fast lookup.	Both are very useful for students.
-
-# Conclusion
-In this lab exercise, I tested ChatGPT and Gemini using five identical prompts covering Generative AI basics, Transformers, real-world applications, LLM scaling, and LLM training steps. Both tools gave accurate, fast, and easy-to-understand answers with no noticeable hallucinations. ChatGPT stood out for its relatable analogies, while Gemini was slightly faster and very neat in its formatting.
-
+Metric,ChatGPT,Claude
+Accuracy,High; short and reliable answers across all 5 prompts.,High; detailed and precise with strong clarity.
+Creativity,Uses simple everyday analogies that are easy to remember.,Uses structured examples and clean step-by-step breakdowns.
+Hallucination,Very low; no factual mistakes seen in any exercise.,Very low; stayed strictly on topic and accurate.
+Reasoning,Direct and to the point; summarizes main ideas fast.,"Deeper and more methodical; explains the ""why"" behind concepts."
+Speed,Faster overall (4–5 seconds per prompt).,Slightly slower (5–7 seconds) due to longer explanations.
+Engineering Usefulness,"Best for quick summaries, coding help, and fast revision.","Best for detailed study notes, documentation, and design trade-offs."
 # Result
 
 A comparative evaluation of ChatGPT and Google Gemini was prepared using five prompts covering the fundamentals of Generative AI, its architectures and applications, scaling in Large Language Models, and the process of building LLMs. The evaluation framework considers accuracy, creativity, hallucination, reasoning, speed, and engineering usefulness. The experiment demonstrates the importance of comparing AI-generated responses systematically and verifying technical information before using it for engineering purposes.
